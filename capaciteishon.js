@@ -1,6 +1,6 @@
 //efectoTablas
-$(document).on('knack-view-render.view_4039 knack-view-render.view_4035', function() {
-  $('#view_4039 tbody tr, #view_4035 tbody tr').each(function(index) {
+$(document).on('knack-view-render.view_4039 knack-view-render.view_4148', function() {
+  $('#view_4039 tbody tr, #view_4148 tbody tr').each(function(index) {
     $(this)
       .css({
         opacity: 0,
@@ -21,9 +21,9 @@ $(document).on('knack-view-render.view_4039 knack-view-render.view_4035', functi
   });
 });
 
-//view_4034
-function cargarView4034() {
-  const view = $('#view_4034');
+//view_4147
+function cargarView4147() {
+  const view = $('#view_4147');
   //si todavía no existe, salir
   if (!view.length) return;
   // efecto formulario
@@ -69,10 +69,11 @@ function cargarView4034() {
 }
 
 //eventoNormalKnack
-$(document).on('knack-view-render.view_4034', function() {
-  cargarView4034();
+$(document).on('knack-view-render.view_4147', function() {
+  cargarView4147();
 });
 //siElScriptCargoDespués
 $(function(){
-  cargarView4034();
+  cargarView4147();
 });
+
